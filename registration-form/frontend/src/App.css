@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f0f2f5; }
+.page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.card { background: #fff; width: 100%; max-width: 420px; padding: 28px; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+h2 { margin: 0 0 18px; text-align: center; }
+.field { margin-bottom: 14px; display: flex; flex-direction: column; }
+label { font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+input:focus { outline: none; border-color: #4f46e5; }
+input.invalid { border-color: #dc2626; }
+.error { color: #dc2626; font-size: 12px; margin-top: 4px; }
+button.submit-btn { width: 100%; padding: 11px; background: #4f46e5; color: #fff; border: 0; border-radius: 6px; font-size: 15px; cursor: pointer; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.alert { padding: 10px; border-radius: 6px; margin-bottom: 14px; font-size: 14px; }
+.alert.success { background: #dcfce7; color: #166534; }
+.alert.error { background: #fee2e2; color: #991b1b; }
+
+/* ---------- navbar ---------- */
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08); position: sticky; top: 0; z-index: 5; }
+.brand { font-weight: 700; color: #4f46e5; }
+.nav-links { display: flex; gap: 8px; }
+.nav-links a { text-decoration: none; color: #444; padding: 7px 14px; border-radius: 6px; font-size: 14px; }
+.nav-links a:hover { background: #eef2ff; }
+.nav-links a.active { background: #4f46e5; color: #fff; }
+
+/* the register page now sits under the navbar */
+.page { min-height: calc(100vh - 58px); }
+
+/* ---------- users page ---------- */
+.users-page { padding: 24px 20px; display: flex; justify-content: center; }
+.users-card { background: #fff; width: 100%; max-width: 960px; padding: 24px; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+.users-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+.users-header h2 { margin: 0; text-align: left; }
+.count { font-size: 13px; color: #666; }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 16px; }
+.search-input { flex: 1 1 260px; min-width: 200px; }
+.toolbar-group { display: flex; align-items: center; gap: 6px; }
+.toolbar-group label { margin: 0; font-size: 13px; font-weight: 600; color: #555; }
+select { padding: 9px 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; background: #fff; }
+select:focus { outline: none; border-color: #4f46e5; }
+
+.table-wrap { overflow-x: auto; }
+.users-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.users-table th, .users-table td { text-align: left; padding: 11px 12px; border-bottom: 1px solid #eee; }
+.users-table th { background: #f8f9fc; font-size: 13px; color: #444; }
+.users-table tbody tr:hover { background: #fafaff; }
+.users-table .actions-col { text-align: right; white-space: nowrap; }
+.users-table td.empty { text-align: center; color: #777; padding: 28px 12px; }
+.error-text { color: #dc2626 !important; }
+
+/* buttons used inside the users page */
+.btn { padding: 7px 14px; border: 1px solid transparent; border-radius: 6px; font-size: 13px; cursor: pointer; margin-left: 6px; }
+.btn:first-child { margin-left: 0; }
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.btn-primary { background: #4f46e5; color: #fff; }
+.btn-light { background: #fff; color: #333; border-color: #ccc; }
+.btn-edit { background: #eef2ff; color: #4338ca; }
+.btn-edit:hover { background: #e0e7ff; }
+.btn-delete { background: #fee2e2; color: #b91c1c; }
+.btn-delete:hover { background: #fecaca; }
+.btn-delete-solid { background: #dc2626; color: #fff; }
+.link-btn { background: none; border: 0; color: #4f46e5; cursor: pointer; text-decoration: underline; font-size: inherit; padding: 0; }
+
+/* ---------- modal ---------- */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 20; }
+.modal { background: #fff; width: 100%; max-width: 400px; padding: 24px; border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.25); }
+.modal h3 { margin: 0 0 16px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+.modal-actions .btn { margin-left: 0; padding: 9px 16px; }
+.confirm-text { font-size: 14px; line-height: 1.5; color: #444; margin: 0; }
